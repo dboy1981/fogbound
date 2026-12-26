@@ -1,0 +1,41 @@
+[
+  {
+    "files": [
+      "assets/gun.wav"
+    ],
+    "name": "gun",
+    "author": "dboy1981",
+    "license": "CC0-1.0",
+    "source": "https://github.com/chr15m/jsfxr",
+    "changes": "由 sound_make 生成：explosion 预设（seed=17）"
+  },
+  {
+    "files": [
+      "assets/sink.wav"
+    ],
+    "name": "sink",
+    "author": "dboy1981",
+    "license": "CC0-1.0",
+    "source": "https://github.com/chr15m/jsfxr",
+    "changes": "由 sound_make 生成：explosion 预设（seed=32）"
+  },
+  {
+    "files": [
+      "assets/impact.wav"
+    ],
+    "name": "impact",
+    "author": "dboy1981",
+    "license": "CC0-1.0",
+    "source": "https://github.com/chr15m/jsfxr",
+    "changes": "由 sound_make 生成：hit 预设（seed=12）"
+  },
+  {
+    "files": [
+      "assets/fleet.svg"
+    ],
+    "name": "雾海突围 · 出击",
+    "author": "雾海突围项目",
+    "license": "CC0-1.0",
+    "source": "本项目原创 SVG 矢量插画"
+  }
+]

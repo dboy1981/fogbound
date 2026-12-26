@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "runs": [
+    {
+      "name": "键盘突围",
+      "screen": "computer",
+      "steps": [
+        {
+          "until": "state.phase==='ready'",
+          "shot": "出击前"
+        },
+        {
+          "press": "Enter",
+          "until": "state.phase==='playing'"
+        },
+        {
+          "press": "Escape",
+          "until": "state.phase==='paused'"
+        },
+        {
+          "press": "Escape",
+          "until": "state.phase==='playing'"
+        },
+        {
+          "run": "const bot=await import('./tests/bot.js'); bot.play(false); true"
+        },
+        {
+          "until": "state.hits>0 && state.shots>=2",
+          "shot": "交火"
+        },
+        {
+          "until": "state.kills>=1",
+          "seconds": 12
+        },
+        {
+          "until": "state.phase==='over' && state.result==='win' && state.kills===3",
+          "seconds": 30,
+          "shot": "突围"
+        },
+        {
+          "tap": "#over button",
+          "until": "state.phase==='playing' && state.kills===0 && state.player.hp===100"
+        }
+      ]
+    },
+    {
+      "name": "触屏突围",
+      "screen": "phone-small",
+      "steps": [
+        {
+          "until": "state.phase==='ready'",
+          "shot": "出击前"
+        },
+        {
+          "turn": true,
+          "shot": "横向封面"
+        },
+        {
+          "turn": true
+        },
+        {
+          "tap": "#start button"
+        },
+        {
+          "tap": "[data-do=pause]",
+          "until": "state.phase==='paused'"
+        },
+        {
+          "tap": "#paused [data-do=resume]",
+          "until": "state.phase==='playing'"
+        },
+        {
+          "run": "const bot=await import('./tests/bot.js'); bot.play(true); true"
+        },
+        {
+          "until": "state.hits>0 && state.shots>=2",
+          "shot": "交火"
+        },
+        {
+          "until": "state.kills>=1",
+          "seconds": 12
+        },
+        {
+          "until": "state.phase==='over' && state.result==='win' && state.kills===3",
+          "seconds": 30,
+          "shot": "突围"
+        },
+        {
+          "tap": "#over button",
+          "until": "state.phase==='playing' && state.kills===0 && state.player.hp===100"
+        }
+      ]
+    }
+  ]
+}

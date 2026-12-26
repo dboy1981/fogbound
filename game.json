@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "title": {
+    "zh": "雾海突围"
+  },
+  "summary": {
+    "zh": "驾驶战舰躲避落弹，锁定敌舰持续炮击，用重炮齐射突破三舰封锁。"
+  },
+  "devices": [
+    "phone",
+    "computer"
+  ],
+  "entry": "index.html",
+  "license": {
+    "code": "MIT",
+    "assets": "CC0-1.0"
+  },
+  "publishers": [
+    "dboy1981"
+  ],
+  "tags": [
+    "海战",
+    "动作",
+    "单人"
+  ]
+}

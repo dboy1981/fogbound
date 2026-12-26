@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN" data-phase="loading"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雾海突围</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="src/style.css"><link rel="stylesheet" href="src/theme.css">
+<script type="module" src="src/main.js"></script></head>
+<body>
+<div id="game"><canvas></canvas></div>
+<header id="hud">
+<div id="hull"><div><span>舰体耐久</span> <b data-show="hp">100</b></div><div class="meter"><i></i></div></div>
+<p>击沉 <b data-show="kills">0</b>/3</p><p class="clock" data-show="time">0:00</p>
+<button data-do="sound" aria-label="静音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9h3l5-4v14l-5-4H4z"/><path class="waves" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="cross" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
+<button data-do="pause" aria-label="暂停"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+</header>
+<p id="say" role="status"></p>
+<div id="controls">
+<div class="helm"><span class="by-keys">WASD 移动　·　点击敌舰锁定</span><span class="by-touch">拖动掌舵</span></div>
+<button id="heavy"><span data-show="burst">齐射</span><small class="by-keys">F</small></button>
+<button id="fire"><span>主炮</span><small class="by-keys">空格</small></button></div>
+<dialog id="start" open>
+<div id="art" aria-hidden="true"></div>
+<section>
+<div class="eyebrow"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="16" cy="5" r="3"/><path d="M16 8V28M8 12H24M4 17Q4 25 16 28Q28 25 28 17M1 21L4 17L9 20M23 20L28 17L31 21"/></svg> FOGBOUND <i></i> 01</div>
+<h1>雾海突围</h1>
+<p class="task">击沉两艘护卫舰与敌方旗舰</p>
+<div class="deploy"><button data-do="start" data-ready="出击" disabled>载入中</button>
+<p class="reason"><span class="by-keys">WASD 掌舵　/　点击敌舰开火　/　F 齐射</span><span class="by-touch">拖动掌舵　/　点敌舰开火　/　按齐射重击</span></p></div>
+</section></dialog>
+<dialog id="paused"><h2>战斗暂停</h2><p>驶出红圈，避开敌方炮火</p><button data-do="resume">继续战斗</button><button data-do="start" class="quiet">重新出击</button></dialog>
+<dialog id="over"><div class="report">战 斗 报 告</div><h2 data-show="result"></h2><p data-show="record"></p><p data-show="tip"></p><button data-do="start">再战一局</button></dialog>
+<script src="src/boot.js"></script></body></html>
